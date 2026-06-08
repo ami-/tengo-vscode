@@ -1,5 +1,5 @@
 import * as vscode from 'vscode';
-import { LanguageClient, LanguageClientOptions, ServerOptions, TransportKind } from 'vscode-languageclient/node';
+import { LanguageClient, LanguageClientOptions, ServerOptions } from 'vscode-languageclient/node';
 
 let client: LanguageClient | undefined;
 
@@ -11,7 +11,6 @@ export function activate(context: vscode.ExtensionContext) {
   const serverOptions: ServerOptions = {
     command: serverPath,
     args: [],
-    transport: TransportKind.stdio,
   };
 
   const clientOptions: LanguageClientOptions = {
