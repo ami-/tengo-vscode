@@ -1,0 +1,45 @@
+{
+  "name": "tengo-vscode",
+  "displayName": "Tengo Language",
+  "description": "LSP support for the Tengo scripting language",
+  "version": "0.1.0",
+  "engines": { "vscode": "^1.75.0" },
+  "activationEvents": ["onLanguage:tengo"],
+  "main": "./out/extension.js",
+  "contributes": {
+    "languages": [{ "id": "tengo", "extensions": [".tengo"] }],
+    "configuration": {
+      "title": "Tengo",
+      "properties": {
+        "tengols.serverPath": {
+          "type": "string",
+          "default": "",
+          "description": "Absolute path to the tengols binary. Leave empty to use tengols from PATH."
+        },
+        "tengofmt.maxLineLen": {
+          "type": "number",
+          "default": 100,
+          "description": "Maximum line length for tengofmt formatter (0 = always expand)."
+        }
+      }
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ami-/tengo-vscode"
+  },
+  "dependencies": {
+    "vscode-languageclient": "^9.0.0"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.75.0",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "@vscode/vsce": "^3.0.0"
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "package": "vsce package"
+  }
+}
