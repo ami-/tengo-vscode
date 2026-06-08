@@ -17,6 +17,16 @@ Powered by [`tengols`](https://github.com/ami-/tengo-language-tools) — the Ten
 - Code completion
 - Formatting (`tengofmt`)
 
+## Installation
+
+Download the latest `.vsix` from the [Releases](https://github.com/ami-/tengo-vscode/releases) page, then install it:
+
+```sh
+code --install-extension tengo-vscode-*.vsix
+```
+
+Or via VSCode UI: **Extensions** (`Ctrl+Shift+X`) → `···` → **Install from VSIX…**
+
 ## Requirements
 
 Build `tengols` and `tengofmt` from [tengo-language-tools](https://github.com/ami-/tengo-language-tools):
